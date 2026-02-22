@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "FundacionRamseyer/1.0.0": {
+        "runtime": {
+          "FundacionRamseyer.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FundacionRamseyer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
