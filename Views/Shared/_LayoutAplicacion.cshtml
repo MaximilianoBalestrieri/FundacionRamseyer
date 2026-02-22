@@ -1,0 +1,85 @@
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Fundación Ramseyer</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    <style>
+        html, body { height: 100%; margin: 0; display: flex; flex-direction: column; }
+        .body-content { flex: 1 0 auto; padding-top: 20px; }
+        footer { text-align: center; padding: 10px 0; background-color: #f0f0f0; color: #333; }
+        .Bien { color: #f0f0f0; margin-left: 10px; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+   @{
+    // Usamos Context.Session directamente, que ya está disponible en todas las vistas
+    var usuario = Context.Session.GetString("Usuario");
+    var nombreyApellido = Context.Session.GetString("NombreyApellido");
+    var fotoPerfil = Context.Session.GetString("FotoPerfil");
+    var rol = Context.Session.GetString("Rol");
+}
+
+    @if (!string.IsNullOrEmpty(usuario))
+    {
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <div class="d-flex align-items-center">
+                    <img src="@(string.IsNullOrEmpty(fotoPerfil) ? Url.Content("~/imagenes/usuarios/default.png") : fotoPerfil)"
+                         style="width:45px; height:45px; object-fit:cover; border-radius:50%; border:1px solid #fff;" />
+                    <div class="Bien">
+                        <p class="mb-0">Hola, <strong>@nombreyApellido</strong></p>
+                        <small class="text-white-100">Rol: @rol</small>
+                    </div>
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index">Inicio</a></li>
+                        @*<li class="nav-item"><a class="nav-link" asp-controller="Usuarios" asp-action="Index">Usuarios</a></li>
+                        
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Ventas</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" asp-controller="Ventas" asp-action="Create">Nueva Venta</a></li>
+                                <li><a class="dropdown-item" asp-controller="Facturas" asp-action="Index">Facturas</a></li>
+                            </ul>
+                        </li> *@
+
+                        @if (rol == "Administrador")
+                        {
+                            <li class="nav-item"><a class="nav-link" asp-controller="Usuarios" asp-action="Index">Usuarios</a></li>
+                        }
+                        
+                        <li class="nav-item"><a class="nav-link text-danger" asp-controller="Login" asp-action="Logout">Cerrar Sesión</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    }
+
+    <div class="container body-content">
+        @RenderBody()
+    </div>
+
+    <footer>
+        <p>&copy; @DateTime.Now.Year - Fundación Ramseyer</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

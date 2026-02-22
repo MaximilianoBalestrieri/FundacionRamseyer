@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FundacionRamseyer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b068e421c450c88b70f3a4d767eb0fc5b6c1597")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c8686198e1139480b22505afe073ab66845e3aa6")]
 [assembly: System.Reflection.AssemblyProductAttribute("FundacionRamseyer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FundacionRamseyer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

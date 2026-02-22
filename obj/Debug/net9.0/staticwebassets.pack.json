@@ -13,40 +13,60 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
-      "Id": "C:\\FundacionRamseyer\\wwwroot\\images\\fondoFunda.JPG",
-      "PackagePath": "staticwebassets\\images\\fondoFunda.JPG"
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\fondoFunda.JPG",
+      "PackagePath": "staticwebassets\\imagenes\\fondoFunda.JPG"
     },
     {
-      "Id": "C:\\FundacionRamseyer\\wwwroot\\images\\fondoFunda2.JPG",
-      "PackagePath": "staticwebassets\\images\\fondoFunda2.JPG"
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\fondoFunda2.JPG",
+      "PackagePath": "staticwebassets\\imagenes\\fondoFunda2.JPG"
     },
     {
-      "Id": "C:\\FundacionRamseyer\\wwwroot\\images\\imagen1.jpg",
-      "PackagePath": "staticwebassets\\images\\imagen1.jpg"
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\imagen1.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\imagen1.jpg"
     },
     {
-      "Id": "C:\\FundacionRamseyer\\wwwroot\\images\\imagen2.jpg",
-      "PackagePath": "staticwebassets\\images\\imagen2.jpg"
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\imagen2.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\imagen2.jpg"
     },
     {
-      "Id": "C:\\FundacionRamseyer\\wwwroot\\images\\imagen3.jpg",
-      "PackagePath": "staticwebassets\\images\\imagen3.jpg"
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\imagen3.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\imagen3.jpg"
     },
     {
-      "Id": "C:\\FundacionRamseyer\\wwwroot\\images\\imagen4.jpg",
-      "PackagePath": "staticwebassets\\images\\imagen4.jpg"
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\imagen4.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\imagen4.jpg"
     },
     {
-      "Id": "C:\\FundacionRamseyer\\wwwroot\\images\\imagen5.jpg",
-      "PackagePath": "staticwebassets\\images\\imagen5.jpg"
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\imagen5.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\imagen5.jpg"
     },
     {
-      "Id": "C:\\FundacionRamseyer\\wwwroot\\images\\logo.webp",
-      "PackagePath": "staticwebassets\\images\\logo.webp"
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\logo.webp",
+      "PackagePath": "staticwebassets\\imagenes\\logo.webp"
     },
     {
-      "Id": "C:\\FundacionRamseyer\\wwwroot\\images\\logoCet.png",
-      "PackagePath": "staticwebassets\\images\\logoCet.png"
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\logoCet.png",
+      "PackagePath": "staticwebassets\\imagenes\\logoCet.png"
+    },
+    {
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\usuarios\\01b01a23-d252-4f34-90e5-34cd0dec51dc.png",
+      "PackagePath": "staticwebassets\\imagenes\\usuarios\\01b01a23-d252-4f34-90e5-34cd0dec51dc.png"
+    },
+    {
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\usuarios\\2e67adeb-68ce-4aae-8c7c-7f8b7e4a9b39.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\usuarios\\2e67adeb-68ce-4aae-8c7c-7f8b7e4a9b39.jpg"
+    },
+    {
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\usuarios\\de558e7f-2441-4a95-8c36-adac29143861.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\usuarios\\de558e7f-2441-4a95-8c36-adac29143861.jpg"
+    },
+    {
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\usuarios\\default.png",
+      "PackagePath": "staticwebassets\\imagenes\\usuarios\\default.png"
+    },
+    {
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\usuarios\\pablo.JPG",
+      "PackagePath": "staticwebassets\\imagenes\\usuarios\\pablo.JPG"
     },
     {
       "Id": "C:\\FundacionRamseyer\\wwwroot\\js\\site.js",

@@ -3,28 +3,41 @@
 }
 
 <style>
-    /* Estilo inspirado en Cumelcan */
+    /* Estilo inspirado en Cumelcan - Responsive */
     .hero-full {
-       background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
-                    url('/images/fondofunda.jpg') no-repeat center center;
+        background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                    url('/imagenes/fondofunda.jpg') no-repeat center center;
         background-size: cover;
-        height: 60vh;
+        /* min-height permite que el contenedor crezca si el texto es mucho para móviles */
+        min-height: 60vh;
         display: flex;
         align-items: center;
         justify-content: center;
         color: white;
         text-align: center;
         border-radius: 0 0 40px 40px;
+        padding: 50px 20px;
     }
 
     .btn-cta {
-        padding: 15px 35px;
-        font-size: 1.2rem;
+        padding: 12px 25px;
+        font-size: 1.1rem;
         border-radius: 50px;
         font-weight: bold;
         transition: all 0.3s ease;
         text-transform: uppercase;
         letter-spacing: 1px;
+        /* En móviles ocupan el ancho disponible */
+        width: 100%;
+    }
+
+    /* Ajustes para tablets y PCs */
+    @@media (min-width: 576px) {
+        .btn-cta {
+            width: auto;
+            padding: 15px 35px;
+            font-size: 1.2rem;
+        }
     }
 
     .btn-cet {
@@ -40,27 +53,42 @@
     }
 
     .section-padding {
-        padding: 80px 0;
+        padding: 60px 0;
+    }
+
+    @@media (min-width: 768px) {
+        .section-padding {
+            padding: 80px 0;
+        }
     }
 
     .display-text {
         font-weight: 800;
-        font-size: 3.5rem;
         text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        line-height: 1.1;
+        /* Tamaño para móviles */
+        font-size: 2.3rem; 
+    }
+
+    /* Tamaño para pantallas grandes */
+    @@media (min-width: 768px) {
+        .display-text {
+            font-size: 3.5rem;
+        }
     }
 </style>
 
 <div class="hero-full shadow-lg">
     <div class="container">
         <h1 class="display-text mb-3">Fundación Beatriz Ramseyer</h1>
-        <p class="lead fs-3 mb-5 fw-light">Comprometidos con el desarrollo integral y la inclusión escolar.</p>
+        <p class="lead fs-4 mb-5 fw-light">Comprometidos con el desarrollo integral y la inclusión escolar.</p>
         
         <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
             <a asp-controller="Cet" asp-action="Index" class="btn btn-cet btn-cta shadow">
                 Centro Educativo Terapéutico
             </a>
             <a href="#conocenos" class="btn btn-outline-light btn-cta">
-                Conocenos más
+                Centro de Día
             </a>
         </div>
     </div>
@@ -84,14 +112,14 @@
     <div class="container">
         <div class="row g-4 text-center">
             <div class="col-md-6">
-                <div class="p-5 border rounded-4 shadow-sm h-100 bg-light">
+                <div class="p-4 p-md-5 border rounded-4 shadow-sm h-100 bg-light">
                     <i class="bi bi-mortarboard text-success mb-3" style="font-size: 3rem;"></i>
-                    <h3 class="fw-bold">Nuesta misión</h3>
-                    <p>Brindar asistencia a niños y jóvenes con o sin discapacidad, cuyas necesidades básicas esten insatisfechas, o sus derechos fuertemente vulnerados.</p>
+                    <h3 class="fw-bold">Nuestra misión</h3>
+                    <p>Brindar asistencia a niños y jóvenes con o sin discapacidad, cuyas necesidades básicas estén insatisfechas, o sus derechos fuertemente vulnerados.</p>
                 </div>
             </div>
             <div class="col-md-6">
-                <div class="p-5 border rounded-4 shadow-sm h-100 bg-light">
+                <div class="p-4 p-md-5 border rounded-4 shadow-sm h-100 bg-light">
                     <i class="bi bi-person-heart text-primary mb-3" style="font-size: 3rem;"></i>
                     <h3 class="fw-bold">Equipo Profesional</h3>
                     <p>Contamos con especialistas en Psicología, Fonoaudiología, Psicopedagogía y más.</p>
