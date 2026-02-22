@@ -1,0 +1,27 @@
+# --- Archivos de salida de compilación ---
+[Bb]in/
+[Oo]bj/
+
+# --- Carpetas de Visual Studio ---
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# --- Archivos de configuración con datos sensibles ---
+# (Idealmente, tus contraseñas irían en user-secrets, no aquí)
+appsettings.Development.json
+
+# --- Carpetas de paquetes de dependencias ---
+node_modules/
+/wwwroot/lib/
+
+# --- Archivos temporales de sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Archivos de publicación ---
+publish/
+*.pubxml
