@@ -13,12 +13,24 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\autodeterminacion.jpeg",
+      "PackagePath": "staticwebassets\\imagenes\\autodeterminacion.jpeg"
+    },
+    {
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\corazon.png",
+      "PackagePath": "staticwebassets\\imagenes\\corazon.png"
+    },
+    {
       "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\fondoFunda.JPG",
       "PackagePath": "staticwebassets\\imagenes\\fondoFunda.JPG"
     },
     {
       "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\fondoFunda2.JPG",
       "PackagePath": "staticwebassets\\imagenes\\fondoFunda2.JPG"
+    },
+    {
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\habilidades.png",
+      "PackagePath": "staticwebassets\\imagenes\\habilidades.png"
     },
     {
       "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\imagen1.jpg",
@@ -47,6 +59,10 @@
     {
       "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\logoCet.png",
       "PackagePath": "staticwebassets\\imagenes\\logoCet.png"
+    },
+    {
+      "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\tiempo.jpeg",
+      "PackagePath": "staticwebassets\\imagenes\\tiempo.jpeg"
     },
     {
       "Id": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\usuarios\\01b01a23-d252-4f34-90e5-34cd0dec51dc.png",

@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "WGmctbVVqr8+Bkg0wpvJbUjhPuYEP5ocIMfQIi1m74k=",
+  "Hash": "TstYITyjHvbzDgrq9NOPlvkFdFmiu3c3CAwL0q4j6aw=",
   "Source": "FundacionRamseyer",
   "BasePath": "_content/FundacionRamseyer",
   "Mode": "Default",
@@ -1445,6 +1445,48 @@
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
+      "Identity": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\autodeterminacion.jpeg",
+      "SourceId": "FundacionRamseyer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\FundacionRamseyer\\wwwroot\\",
+      "BasePath": "_content/FundacionRamseyer",
+      "RelativePath": "imagenes/autodeterminacion#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "rgktyx4la6",
+      "Integrity": "Je16FeaP+7a8R6tbVcFGqk4lUISyfkZpY0jid2yGY+4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\autodeterminacion.jpeg"
+    },
+    {
+      "Identity": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\corazon.png",
+      "SourceId": "FundacionRamseyer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\FundacionRamseyer\\wwwroot\\",
+      "BasePath": "_content/FundacionRamseyer",
+      "RelativePath": "imagenes/corazon#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "dqyoyzc60o",
+      "Integrity": "KyxY7W+1K+657qFliamjhmYIctrFUY8Tt415KpqmZmg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\corazon.png"
+    },
+    {
       "Identity": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\fondoFunda.JPG",
       "SourceId": "FundacionRamseyer",
       "SourceType": "Discovered",
@@ -1485,6 +1527,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\imagenes\\fondoFunda2.JPG"
+    },
+    {
+      "Identity": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\habilidades.png",
+      "SourceId": "FundacionRamseyer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\FundacionRamseyer\\wwwroot\\",
+      "BasePath": "_content/FundacionRamseyer",
+      "RelativePath": "imagenes/habilidades#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "xml0hpbt4h",
+      "Integrity": "d+1GSG7AvAXB5SCVnoad7qDTJHTqotLzFpn5R49Ld+8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\habilidades.png"
     },
     {
       "Identity": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\imagen1.jpg",
@@ -1632,6 +1695,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\imagenes\\logoCet.png"
+    },
+    {
+      "Identity": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\tiempo.jpeg",
+      "SourceId": "FundacionRamseyer",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\FundacionRamseyer\\wwwroot\\",
+      "BasePath": "_content/FundacionRamseyer",
+      "RelativePath": "imagenes/tiempo#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2bcsnk2s8m",
+      "Integrity": "smtM5jhe9Mr87ijAQnk+Tox7jfDTL2BX665KNoX7diA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\imagenes\\tiempo.jpeg"
     },
     {
       "Identity": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\usuarios\\01b01a23-d252-4f34-90e5-34cd0dec51dc.png",
@@ -4214,6 +4298,170 @@
       ]
     },
     {
+      "Route": "imagenes/autodeterminacion.jpeg",
+      "AssetFile": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\autodeterminacion.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10049"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Je16FeaP+7a8R6tbVcFGqk4lUISyfkZpY0jid2yGY+4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 20:17:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Je16FeaP+7a8R6tbVcFGqk4lUISyfkZpY0jid2yGY+4="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/autodeterminacion.rgktyx4la6.jpeg",
+      "AssetFile": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\autodeterminacion.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "10049"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Je16FeaP+7a8R6tbVcFGqk4lUISyfkZpY0jid2yGY+4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 20:17:03 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "rgktyx4la6"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/autodeterminacion.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Je16FeaP+7a8R6tbVcFGqk4lUISyfkZpY0jid2yGY+4="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/corazon.dqyoyzc60o.png",
+      "AssetFile": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\corazon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "39372"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KyxY7W+1K+657qFliamjhmYIctrFUY8Tt415KpqmZmg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 20:20:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dqyoyzc60o"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/corazon.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KyxY7W+1K+657qFliamjhmYIctrFUY8Tt415KpqmZmg="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/corazon.png",
+      "AssetFile": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\corazon.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "39372"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KyxY7W+1K+657qFliamjhmYIctrFUY8Tt415KpqmZmg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 20:20:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KyxY7W+1K+657qFliamjhmYIctrFUY8Tt415KpqmZmg="
+        }
+      ]
+    },
+    {
       "Route": "imagenes/fondoFunda.JPG",
       "AssetFile": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\fondoFunda.JPG",
       "Selectors": [],
@@ -4374,6 +4622,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-UrdJlD4/rSq53QxWESd80Ro0ZHtSdM8wFSVNcHmHJhA="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/habilidades.png",
+      "AssetFile": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\habilidades.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62175"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"d+1GSG7AvAXB5SCVnoad7qDTJHTqotLzFpn5R49Ld+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 20:15:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-d+1GSG7AvAXB5SCVnoad7qDTJHTqotLzFpn5R49Ld+8="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/habilidades.xml0hpbt4h.png",
+      "AssetFile": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\habilidades.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62175"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"d+1GSG7AvAXB5SCVnoad7qDTJHTqotLzFpn5R49Ld+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 20:15:29 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xml0hpbt4h"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/habilidades.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-d+1GSG7AvAXB5SCVnoad7qDTJHTqotLzFpn5R49Ld+8="
         }
       ]
     },
@@ -4948,6 +5278,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-7H4QjlUfn07fZUKn673Yl1EvyKeLYNqzbnk1rVHsx44="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/tiempo.2bcsnk2s8m.jpeg",
+      "AssetFile": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\tiempo.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7815"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"smtM5jhe9Mr87ijAQnk+Tox7jfDTL2BX665KNoX7diA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 20:18:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2bcsnk2s8m"
+        },
+        {
+          "Name": "label",
+          "Value": "imagenes/tiempo.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-smtM5jhe9Mr87ijAQnk+Tox7jfDTL2BX665KNoX7diA="
+        }
+      ]
+    },
+    {
+      "Route": "imagenes/tiempo.jpeg",
+      "AssetFile": "C:\\FundacionRamseyer\\wwwroot\\imagenes\\tiempo.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7815"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"smtM5jhe9Mr87ijAQnk+Tox7jfDTL2BX665KNoX7diA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Mar 2026 20:18:05 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-smtM5jhe9Mr87ijAQnk+Tox7jfDTL2BX665KNoX7diA="
         }
       ]
     },

@@ -36,6 +36,30 @@
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"z8ms80uaff"},{"Name":"integrity","Value":"sha256-o8f\u002BlkUXdkVJ5V8QmKbejtDn3/g6pgcnPlumifsp4vE="},{"Name":"label","Value":"_content/FundacionRamseyer/FundacionRamseyer.bundle.scp.css"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1135"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022o8f\u002BlkUXdkVJ5V8QmKbejtDn3/g6pgcnPlumifsp4vE=\u0022"},{"Name":"Last-Modified","Value":"Sun, 22 Feb 2026 00:15:56 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/autodeterminacion.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\autodeterminacion.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Je16FeaP\u002B7a8R6tbVcFGqk4lUISyfkZpY0jid2yGY\u002B4="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"10049"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Je16FeaP\u002B7a8R6tbVcFGqk4lUISyfkZpY0jid2yGY\u002B4=\u0022"},{"Name":"Last-Modified","Value":"Tue, 10 Mar 2026 20:17:03 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/autodeterminacion.rgktyx4la6.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\autodeterminacion.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"rgktyx4la6"},{"Name":"integrity","Value":"sha256-Je16FeaP\u002B7a8R6tbVcFGqk4lUISyfkZpY0jid2yGY\u002B4="},{"Name":"label","Value":"_content/FundacionRamseyer/imagenes/autodeterminacion.jpeg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"10049"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022Je16FeaP\u002B7a8R6tbVcFGqk4lUISyfkZpY0jid2yGY\u002B4=\u0022"},{"Name":"Last-Modified","Value":"Tue, 10 Mar 2026 20:17:03 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/corazon.dqyoyzc60o.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\corazon.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"dqyoyzc60o"},{"Name":"integrity","Value":"sha256-KyxY7W\u002B1K\u002B657qFliamjhmYIctrFUY8Tt415KpqmZmg="},{"Name":"label","Value":"_content/FundacionRamseyer/imagenes/corazon.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"39372"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022KyxY7W\u002B1K\u002B657qFliamjhmYIctrFUY8Tt415KpqmZmg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 10 Mar 2026 20:20:26 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/corazon.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\corazon.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-KyxY7W\u002B1K\u002B657qFliamjhmYIctrFUY8Tt415KpqmZmg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"39372"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022KyxY7W\u002B1K\u002B657qFliamjhmYIctrFUY8Tt415KpqmZmg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 10 Mar 2026 20:20:26 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/fondoFunda.JPG">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\fondoFunda.JPG'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
@@ -59,6 +83,18 @@
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-UrdJlD4/rSq53QxWESd80Ro0ZHtSdM8wFSVNcHmHJhA="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"80262"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022UrdJlD4/rSq53QxWESd80Ro0ZHtSdM8wFSVNcHmHJhA=\u0022"},{"Name":"Last-Modified","Value":"Sun, 22 Feb 2026 02:15:27 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/habilidades.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\habilidades.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-d\u002B1GSG7AvAXB5SCVnoad7qDTJHTqotLzFpn5R49Ld\u002B8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"62175"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022d\u002B1GSG7AvAXB5SCVnoad7qDTJHTqotLzFpn5R49Ld\u002B8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 10 Mar 2026 20:15:29 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/habilidades.xml0hpbt4h.png">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\habilidades.png'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"xml0hpbt4h"},{"Name":"integrity","Value":"sha256-d\u002B1GSG7AvAXB5SCVnoad7qDTJHTqotLzFpn5R49Ld\u002B8="},{"Name":"label","Value":"_content/FundacionRamseyer/imagenes/habilidades.png"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"62175"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022d\u002B1GSG7AvAXB5SCVnoad7qDTJHTqotLzFpn5R49Ld\u002B8=\u0022"},{"Name":"Last-Modified","Value":"Tue, 10 Mar 2026 20:15:29 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/imagen1.jpg">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\imagen1.jpg'))</AssetFile>
@@ -143,6 +179,18 @@
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-7H4QjlUfn07fZUKn673Yl1EvyKeLYNqzbnk1rVHsx44="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"1644350"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u00227H4QjlUfn07fZUKn673Yl1EvyKeLYNqzbnk1rVHsx44=\u0022"},{"Name":"Last-Modified","Value":"Mon, 03 Mar 2025 17:24:17 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/tiempo.2bcsnk2s8m.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\tiempo.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"2bcsnk2s8m"},{"Name":"integrity","Value":"sha256-smtM5jhe9Mr87ijAQnk\u002BTox7jfDTL2BX665KNoX7diA="},{"Name":"label","Value":"_content/FundacionRamseyer/imagenes/tiempo.jpeg"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"7815"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022smtM5jhe9Mr87ijAQnk\u002BTox7jfDTL2BX665KNoX7diA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 10 Mar 2026 20:18:05 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/tiempo.jpeg">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\tiempo.jpeg'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-smtM5jhe9Mr87ijAQnk\u002BTox7jfDTL2BX665KNoX7diA="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"7815"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022smtM5jhe9Mr87ijAQnk\u002BTox7jfDTL2BX665KNoX7diA=\u0022"},{"Name":"Last-Modified","Value":"Tue, 10 Mar 2026 20:18:05 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/FundacionRamseyer/imagenes/usuarios/01b01a23-d252-4f34-90e5-34cd0dec51dc.png">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\imagenes\usuarios\01b01a23-d252-4f34-90e5-34cd0dec51dc.png'))</AssetFile>
